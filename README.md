@@ -1,9 +1,7 @@
 # automata
-
-Cellular automata (1D rules, Game of Life, Wireworld). Zero dependencies, single file, Python 3.8+.
-
+#!/usr/bin/env python3
 ## Usage
-
 ```bash
 python3 automata.py --help
 ```
+Single-file Python, zero dependencies.
